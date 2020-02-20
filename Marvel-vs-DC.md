@@ -7,13 +7,10 @@
 *  [Comics and Collectables](#Comics-and-Collectables)
 *  [Who is the winner](#Who-is-the-winner)
 
-&mdash; [Movies and Cinema](#Movies-and-Cinema)
-
-&mdash; [TV Shows](#TV-Shows)
-
-&mdash; [Comics and Collectables](#Comics-and-Collectables)
-
-&mdash;[Who is the winner](#Who-is-the-winner)
+[&mdash; Movies and Cinema](#Movies-and-Cinema)
+[&mdash; TV Shows](#TV-Shows)
+[&mdash; Comics and Collectables](#Comics-and-Collectables)
+[&mdash; Who is the winner](#Who-is-the-winner)
 
 <hr width="50%">
 
