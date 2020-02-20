@@ -1,5 +1,7 @@
 [Comics and Collectables](#Comics-and-Collectables)
 
+<hr width="50%">
+
 # Marvel or DC?
 
 This is a debate that has been in the hearts of every comic book fan for years. And to answer it we need to split the debate over 3 distinct sections:
