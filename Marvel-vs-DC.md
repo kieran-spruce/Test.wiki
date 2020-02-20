@@ -5,7 +5,7 @@ This is a debate that has been in the hearts of every comic book fan for years. 
 * **TV Shows**
 * **Comics and Collectables**
 
-_Lets jump right in the deep end and compare the contributions of each company to three sections._
+*Lets jump right in the deep end and compare the contributions of each company to three sections.*
 
 
 ***
