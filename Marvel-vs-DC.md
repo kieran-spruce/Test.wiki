@@ -23,7 +23,7 @@ This is a debate that has been in the hearts of every comic book fan for years. 
 
 [DC Comics](https://www.dccomics.com/) have a much darker theme when it comes to movies with the likes of the Dark Knight series and the Batman v Superman series. This can sometimes limit their audience.
 
-![DC universe](https://user-images.githubusercontent.com/61008571/74927716-0c20ca80-53d0-11ea-94c5-5d4e716820d6.jpg)
+
 
 ## TV shows
 
@@ -34,6 +34,8 @@ DC have always been doing well in this category due to the Arrow kicking off an 
 ## Comics and Collectables
 
 This is very much down to taste due to the variety of different characters. Most people will usually give the edge here to whichever characters they connect with the most.
+
+![DC universe](https://user-images.githubusercontent.com/61008571/74927716-0c20ca80-53d0-11ea-94c5-5d4e716820d6.jpg)
 
 ### Who is the winner?
 
