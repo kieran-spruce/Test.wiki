@@ -1,0 +1,32 @@
+# Marvel or DC?
+
+This is a debate that has been in the hearts of every comic book fan for years. And to answer it we need to split the debate over 3 distinct sections:
+* **Movies/Cinema**
+* **TV Shows**
+* **Comics and Collectables**
+
+_Lets jump right in the deep end and compare the contributions of each company to three sections._
+
+
+***
+
+
+## Movies/Cinema
+
+[Marvel](https://www.marvel.com/) has the MCU (marvel Cinematic Universe) which is quite a tough act to follow for any rival company. However, some critics and fans have described it as too childish.
+
+[DC Comics](https://www.dccomics.com/) have a much darker theme when it comes to movies with the likes of the Dark Knight series and the Batman v Superman series. This can sometimes limit their audience.
+
+## TV shows
+
+Marvel has been creating some excellent TV shows lately with the likes of Daredevil and the Punisher on Netflix. Before this they were struggling in this category.
+
+DC have always been doing well in this category due to the Arrow kicking off an entire universe of characters such as the Flash, Super girl etc. This is very similar to the Marvel created the MCU.
+
+## Comics and Collectables
+
+This is very much down to taste due to the variety of different characters. Most people will usually give the edge here to whichever characters they connect with the most.
+
+### Who is the winner?
+
+> This is all down to personal preference and it isn't for one person to decide. It also depends on what your preferred medium is. The safest bet is for you to try both and decide for yourself. *_Personally, I love them both._*
