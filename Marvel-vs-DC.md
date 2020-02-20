@@ -59,7 +59,7 @@ This is very much down to taste due to the variety of different characters. Most
 
 `Just a side note, Marvel having Stan Lee gives them a slight edge. What a legend`
 
-**Click the image to follow the link** (_not relevant to the subject, just an example_).
+**Click the image below to follow the link** (_not relevant to the subject, just an example_).
 <a href="https://play.buto.tv/NTBWH" target="_blank"><img src="https://user-images.githubusercontent.com/61008571/74931407-738e4880-53d7-11ea-86f2-456246a27709.jpg" 
 width="540" height="480" border="10" /></a>
 
