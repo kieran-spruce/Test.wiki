@@ -2,10 +2,18 @@
 
 [Movies and Cinema](#Movies-and-Cinema)&nbsp; |&nbsp; [TV Shows](#TV-Shows)&nbsp; | &nbsp;[Comics and Collectables](#Comics-and-Collectables) &nbsp;|&nbsp; [Who is the winner](#Who-is-the-winner)
 
-- [Movies and Cinema](#Movies-and-Cinema)
-- [TV Shows](#TV-Shows)
-- [Comics and Collectables](#Comics-and-Collectables)
-- [Who is the winner](#Who-is-the-winner)
+*  [Movies and Cinema](#Movies-and-Cinema)
+*  [TV Shows](#TV-Shows)
+*  [Comics and Collectables](#Comics-and-Collectables)
+*  [Who is the winner](#Who-is-the-winner)
+
+&mdash; [Movies and Cinema](#Movies-and-Cinema)
+
+&mdash; [TV Shows](#TV-Shows)
+
+&mdash; [Comics and Collectables](#Comics-and-Collectables)
+
+&mdash;[Who is the winner](#Who-is-the-winner)
 
 <hr width="50%">
 
