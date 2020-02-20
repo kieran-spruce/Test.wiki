@@ -45,4 +45,8 @@ This is very much down to taste due to the variety of different characters. Most
 
 `Just a side note, Marvel having Stan Lee gives them a slight edge. What a legend`
 
-<video src="video.mp4" width="320" height="200" controls preload></video>
+<img width="500" height="350" src="https://user-images.githubusercontent.com/61008571/74930835-53aa5500-53d6-11ea-8e4a-db9a48070486.jpg"/>
+
+<a href="https://www.youtube.com/watch?v=UGsYyHU7XKs" target="_blank"><img src="http://img.youtube.com/vi/UGsYyHU7XKs/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="540" height="480" border="10" /></a>
+
