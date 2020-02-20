@@ -1,11 +1,11 @@
-[Comics and Collectables](#Comics-and-Collectables)
+[Movies and Cinema](#Movies-and-Cinema)&nbsp; |&nbsp; [TV Shows](#TV-Shows)&nbsp; | &nbsp;[Comics and Collectables](#Comics-and-Collectables) &nbsp;|&nbsp; [Who is the winner](#Who-is-the-winner)
 
 <hr width="50%">
 
 # Marvel or DC?
 
 This is a debate that has been in the hearts of every comic book fan for years. And to answer it we need to split the debate over 3 distinct sections:
-* **Movies/Cinema**
+* **Movies and Cinema**
 * **TV Shows**
 * **Comics and Collectables**
 
@@ -15,7 +15,7 @@ This is a debate that has been in the hearts of every comic book fan for years. 
 ***
 
 
-## Movies/Cinema
+## Movies and Cinema
 
 <img align="right" width="500" height="150" src="https://user-images.githubusercontent.com/61008571/74924279-1049e980-53ca-11ea-8b38-9d20e26686b9.png"/>
 
