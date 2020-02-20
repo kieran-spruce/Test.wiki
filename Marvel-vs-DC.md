@@ -29,4 +29,4 @@ This is very much down to taste due to the variety of different characters. Most
 
 ### Who is the winner?
 
-> This is all down to personal preference and it isn't for one person to decide. It also depends on what your preferred medium is. The safest bet is for you to try both and decide for yourself. *_Personally, I love them both._*
+> This is all down to personal preference and it isn't for one person to decide. It also depends on what your preferred medium is. The safest bet is for you to try both and decide for yourself. **Personally, _I love them both._**
