@@ -21,9 +21,9 @@ This is a debate that has been in the hearts of every comic book fan for years. 
 
 [Marvel](https://www.marvel.com/) has the MCU (marvel Cinematic Universe) which is quite a tough act to follow for any rival company. However, some critics and fans have described it as too childish.
 
-![MCU](https://user-images.githubusercontent.com/61008571/74924279-1049e980-53ca-11ea-8b38-9d20e26686b9.png)
-
 [DC Comics](https://www.dccomics.com/) have a much darker theme when it comes to movies with the likes of the Dark Knight series and the Batman v Superman series. This can sometimes limit their audience.
+
+![DC universe](https://user-images.githubusercontent.com/61008571/74927716-0c20ca80-53d0-11ea-94c5-5d4e716820d6.jpg)
 
 ## TV shows
 
